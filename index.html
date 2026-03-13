@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum JavaScript</title>
+    <style>
+        /* CSS sederhana agar tampilan mirip dengan contoh gambar ke-3 */
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f0f0f0; }
+        .container { background: white; padding: 40px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center; }
+        button { background-color: #007bff; color: white; border: none; padding: 10px 20px; margin: 5px; border-radius: 5px; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+        #tanggal { margin-top: 20px; font-weight: bold; color: #333; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Praktikum JavaScript</h1>
+        <p>Contoh Pop Up Alert dan Date</p>
+
+        <button onclick="show()">Tampilkan Nama</button>
+        <button onclick="tampil()">Tampilkan Tanggal</button>
+
+        <div id="tanggal"></div>
+    </div>
+
+    <script>
+        // alert (menampilkan pesan pada browser)
+        alert("Ini sebuah alert dari internal JS!");
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
